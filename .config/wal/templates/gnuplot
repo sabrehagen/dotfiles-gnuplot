@@ -1,0 +1,40 @@
+# ============================================================================
+# COLOR PARAMETERS
+# ============================================================================
+#
+# Background color
+background_color = "{background}"
+
+# Line colors for the plot
+line_color_1 = "{color6}"
+line_color_2 = "{color7}"
+line_color_3 = "{color3}"
+
+# Border and axes color
+border_color = "{color4}"
+
+# Key/legend text color
+key_color = "{color2}"
+
+# Axis labels and title color
+axis_label_color = "{color3}"
+
+# Basic configs
+set grid
+set isosamples 50
+set hidden3d
+
+# Draw a background
+set object rectangle from screen 0,0 to screen 1,1 behind fillcolor rgb background_color fillstyle solid noborder
+
+# Color some lines
+set linetype 1 lw 2 lc rgb line_color_1 pointtype 6
+set linetype 2 lw 2 lc rgb line_color_2 pointtype 6
+set linetype 3 lw 2 lc rgb line_color_3 pointtype 6
+
+# Key and border colors
+set border lw 3 lc rgb border_color
+set key textcolor rgb key_color
+set xlabel "X" textcolor rgb axis_label_color
+set ylabel "Y" textcolor rgb axis_label_color
+set zlabel "Z" textcolor rgb axis_label_color
