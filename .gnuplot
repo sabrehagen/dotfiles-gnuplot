@@ -1,1 +1,1 @@
-/home/jackson/.cache/wal/gnuplot
+.cache/wal/gnuplot
